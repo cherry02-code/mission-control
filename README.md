@@ -1,4 +1,3 @@
-Built an aerospace-themed interactive website with live ISS tracking and 3D orbital visualization.
 
 
 Mission Control – Project Explanation
